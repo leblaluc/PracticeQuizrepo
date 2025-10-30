@@ -11,6 +11,6 @@ package git.practicequiz;
 public class PracticeQuiz {
 
     public static void main(String[] args) {
-        System.out.println("Modification 3!");
+        System.out.println("Modification Made from GitHub!");
     }
 }
